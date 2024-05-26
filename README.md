@@ -48,13 +48,8 @@ Overall, I am a collector and fan of all things pop culture, and I enjoy express
 
 ## Other Skills and TechStacks
 
-* <code><img height="20" alt="MongoDB" src="https://w7.pngwing.com/pngs/956/695/png-transparent-mongodb-original-wordmark-logo-icon-thumbnail.png"></code> MongoDB
-
-* <code><img height="20" alt="Express.js" src="https://www.edureka.co/blog/wp-content/uploads/2019/07/express-logo.png"></code> Express.js
-
 * <img height="20" alt="React" src="https://w7.pngwing.com/pngs/403/269/png-transparent-react-react-native-logos-brands-in-colors-icon-thumbnail.png"></code> React
 
-* <img height="20" alt="Node.js" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/2560px-Node.js_logo.svg.png"></code> Node.js
 
 * <code><img height="20" alt="xml" src="https://raw.githubusercontent.com/github/explore/05a6f4c574a32b6b2f04c2e589f6c82d9df46a5d/topics/xml/xml.png"></code> XML
 
