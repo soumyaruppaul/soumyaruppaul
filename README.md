@@ -6,7 +6,7 @@
 
 I was born in Asansol - The City of Brotherhood in West Bengal (India).
 
-### ✨ ✨ As a dedicated Software Engineer (Frontend Developer - SAP UI5/Fiori and React) with a focus on frontend development in SAP UI5 and React, I bring a unique blend of technical prowess and creative problem-solving. 
+### ✨ ✨ As a dedicated Software Engineer (Frontend Developer) with a focus on frontend development in SAP UI5 and React, I bring a unique blend of technical prowess and creative problem-solving. 
 
 ### 🎓 Certifications:
 
@@ -49,7 +49,6 @@ Overall, I am a collector and fan of all things pop culture, and I enjoy express
 ## Other Skills and TechStacks
 
 * <img height="20" alt="React" src="https://w7.pngwing.com/pngs/403/269/png-transparent-react-react-native-logos-brands-in-colors-icon-thumbnail.png"></code> React
-
 
 * <code><img height="20" alt="xml" src="https://raw.githubusercontent.com/github/explore/05a6f4c574a32b6b2f04c2e589f6c82d9df46a5d/topics/xml/xml.png"></code> XML
 
