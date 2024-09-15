@@ -54,7 +54,7 @@ Overall, I am a collector and fan of all things pop culture, and I enjoy express
 
 * <code><img height="20" alt="React" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/React_Logo_SVG.svg/120px-React_Logo_SVG.svg.png"></code> ReactJS
   
-* <code><img height="20" alt="Angular" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/AngularJS_logo.svg/120px-AngularJS_logo.svg.png"></code> AngularJS
+* <code><img height="20" alt="Angular" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Angular_Logo_SVG.svg/200px-Angular_Logo_SVG.svg.png"></code> Angular
   
 * <code><img height="20" alt="Node" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/120px-Node.js_logo.svg.png"></code> Node.js
   
