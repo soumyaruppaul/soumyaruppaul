@@ -6,7 +6,7 @@
 
 I was born in Asansol - The City of Brotherhood in West Bengal (India).
 
-### ✨ ✨ As a dedicated Software Engineer (Frontend Developer) with a focus on frontend development in SAP UI5 and React, I bring a unique blend of technical prowess and creative problem-solving. 
+### ✨ ✨ As a dedicated Software Engineer (Frontend Developer - SAP UI5/Fiori and React) with a focus on frontend development in SAP UI5 and React, I bring a unique blend of technical prowess and creative problem-solving. 
 
 ### 🎓 Certifications:
 
