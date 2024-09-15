@@ -50,11 +50,17 @@ Overall, I am a collector and fan of all things pop culture, and I enjoy express
 
 ## Other Skills and TechStacks
 
-* <img height="20" alt="React" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/React_Logo_SVG.svg/120px-React_Logo_SVG.svg.png"> ReactJS
+* <code><img height="20" alt="React" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/React_Logo_SVG.svg/120px-React_Logo_SVG.svg.png"></code> ReactJS
   
-* <code><img height="20" alt="React" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/AngularJS_logo.svg/120px-AngularJS_logo.svg.png"></code> AngularJS
+* <code><img height="20" alt="Angular" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/AngularJS_logo.svg/120px-AngularJS_logo.svg.png"></code> AngularJS
   
-* <code><img height="20" alt="React" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/120px-Node.js_logo.svg.png"></code> Node.js
+* <code><img height="20" alt="Node" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/120px-Node.js_logo.svg.png"></code> Node.js
+  
+* <code><img height="20" alt="Express" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Expressjs.png/120px-Expressjs.png"></code> Express.js
+  
+* <code><img height="20" alt="MongoDB" src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5a/MongoDB_Fores-Green.svg/250px-MongoDB_Fores-Green.svg.png"></code> MongoDB
+
+* <code><img height="20" alt="JS" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/600px-JavaScript-logo.png"></code> JavaScript
 
 * <code><img height="20" alt="xml" src="https://raw.githubusercontent.com/github/explore/05a6f4c574a32b6b2f04c2e589f6c82d9df46a5d/topics/xml/xml.png"></code> XML
 
