@@ -6,7 +6,9 @@
 
 I was born in Asansol - The City of Brotherhood in West Bengal (India).
 
-### ✨ ✨ As a dedicated Software Engineer (Frontend Developer) with a focus on frontend development in SAP UI5 and React, I bring a unique blend of technical prowess and creative problem-solving. 
+### ✨ ✨ As a dedicated Software Engineer (Frontend Developer) with a focus on frontend development in SAP UI5 and React, I bring a unique blend of technical prowess and creative problem-solving.
+
+### I am on my journey to become a Full-Stack (MERN/MEAN) developer!
 
 #### A Jedi Padwan, hunter gatherer of knowledge, stamps, comics and toys. Musicaholic and movie enthusiast. A huge sci-fi and fantasy fan.
 
