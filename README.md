@@ -1,4 +1,4 @@
-<img width="555" height="597" alt="image" src="https://github.com/user-attachments/assets/28946443-84c6-4b0a-8dea-daf6ada2ec9b" />### Hello World👋
+### Hello World👋
 
 # I Am Soumyarup Paul!
 
