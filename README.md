@@ -1,4 +1,4 @@
-### Hello World👋
+<img width="555" height="597" alt="image" src="https://github.com/user-attachments/assets/28946443-84c6-4b0a-8dea-daf6ada2ec9b" />### Hello World👋
 
 # I Am Soumyarup Paul!
 
@@ -54,7 +54,7 @@ Overall, I am a collector and fan of all things pop culture, and I enjoy express
 
 * <code><img height="20" alt="React" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/React_Logo_SVG.svg/120px-React_Logo_SVG.svg.png"></code> ReactJS
   
-* <code><img height="20" alt="Angular" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Angular_Logo_SVG.svg/200px-Angular_Logo_SVG.svg.png"></code> Angular
+* <code><img height="20" alt="Angular" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/AngularJS_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"></code> Angular
   
 * <code><img height="20" alt="Node" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/120px-Node.js_logo.svg.png"></code> Node.js
   
@@ -62,7 +62,7 @@ Overall, I am a collector and fan of all things pop culture, and I enjoy express
   
 * <code><img height="20" alt="MongoDB" src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5a/MongoDB_Fores-Green.svg/250px-MongoDB_Fores-Green.svg.png"></code> MongoDB
 
-* <code><img height="20" alt="JS" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/600px-JavaScript-logo.png"></code> JavaScript
+* <code><img height="20" alt="JS" src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Logo_of_TC39.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"></code> JavaScript
 
 * <code><img height="20" alt="xml" src="https://raw.githubusercontent.com/github/explore/05a6f4c574a32b6b2f04c2e589f6c82d9df46a5d/topics/xml/xml.png"></code> XML
 
