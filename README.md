@@ -39,16 +39,16 @@ Overall, I am a collector and fan of all things pop culture, and I enjoy express
 
 ## SAP Ecosystem Skills and TechStacks
 
-* <code><img height="20" alt="sap" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/SAP_2011_logo.svg/455px-SAP_2011_logo.svg.png"></code> Cloud for Customer - Sales/Service Cloud and Cloud Application Studio
+* <code><img height="20" alt="sap" src="https://en.wikipedia.org/wiki/SAP#/media/File:SAP_2011_logo.svg"></code> Cloud for Customer - Sales/Service Cloud and Cloud Application Studio
 
 
-* <code><img height="20" alt="sap" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/SAP_2011_logo.svg/455px-SAP_2011_logo.svg.png"></code> Build Applications and Automations - SAP AppGyver/Build Apps and SAP Process Automation
+* <code><img height="20" alt="sap" src="https://en.wikipedia.org/wiki/SAP#/media/File:SAP_2011_logo.svg"></code> Build Applications and Automations - SAP AppGyver/Build Apps and SAP Process Automation
 
 
-* <code><img height="20" alt="sap" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/SAP_2011_logo.svg/455px-SAP_2011_logo.svg.png"></code> Fiori/UI5 - Web IDE, SAP Business Application Studio and WorkZone/Fiori Cloud 
+* <code><img height="20" alt="sap" src="https://en.wikipedia.org/wiki/SAP#/media/File:SAP_2011_logo.svg"></code> Fiori/UI5 - Web IDE, SAP Business Application Studio and WorkZone/Fiori Cloud 
 
 
-* <code><img height="20" alt="sap" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/SAP_2011_logo.svg/455px-SAP_2011_logo.svg.png"></code> Business Technology Platform - Cloud Analytics Platform, and HANA
+* <code><img height="20" alt="sap" src="https://en.wikipedia.org/wiki/SAP#/media/File:SAP_2011_logo.svg"></code> Business Technology Platform - Cloud Analytics Platform, and HANA
 
 ## Other Skills and TechStacks
 
