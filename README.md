@@ -14,6 +14,14 @@ I was born in Asansol - The City of Brotherhood in West Bengal (India).
 
 ### 🎓 Certifications:
 
+SAP Certified - SAP Fiori Application Developer
+
+SAP Certified - SAP Fiori System Administration
+
+SAP Certified - Joule Studio Developer
+
+SAP Certified - SAP Generative AI Developer
+
 SAP Certified Development Associate - SAP Fiori Application Developer
 
 SAP Certified Citizen Developer Associate - SAP Build Low-code/No-code Applications and Automations
